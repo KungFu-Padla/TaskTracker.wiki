@@ -2,4 +2,4 @@
 
 Система управления личными задачами. Выполнено в рамках лабораторных работ.
 ## Макеты (Figma)
-[Ссылка на макеты TaskTracker в Figma](https://www.figma.com)
+[Макеты TaskTracker (HTML-прототипы)](https://github.com/<ваш-логин>/TaskTracker/tree/develop/docs/lab6_figma)
